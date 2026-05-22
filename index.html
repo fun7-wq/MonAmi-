@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВЕСТНИК MON AMI | Эксклюзивный выпуск</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        body: ['Lora', 'serif'],
+                    },
+                    colors: {
+                        magazine: {
+                            bg: '#fbfaf8',      // Очень мягкий кремовый/белый
+                            text: '#1c1917',    // Мягкий черный
+                            accent: '#be123c',  // Розово-красный акцент
+                            border: '#e7e5e4',  // Светло-серый
+                            card: '#ffffff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fbfaf8;
+            color: #1c1917;
+            font-family: 'Lora', serif;
+        }
+        
+        .magazine-title {
+            letter-spacing: -0.02em;
+        }
+        
+        .accent-text {
+            color: #be123c;
+        }
+
+        /* Красивые буквицы (первая буква абзаца) для стиля глянца */
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 3.5rem;
+            line-height: 0.8;
+            padding-top: 4px;
+            padding-right: 8px;
+            padding-left: 3px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            color: #be123c;
+        }
+
+        /* Плавная прокрутка для якорных ссылок */
+        html { scroll-behavior: smooth; }
+        
+        /* Улучшаем внешний вид скроллбара */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 10px; }
+    </style>
+</head>
+<body class="antialiased leading-relaxed selection:bg-rose-200 selection:text-rose-900">
+
+    <header class="py-10 px-4 text-center border-b border-magazine-border bg-magazine-bg">
+        <div class="max-w-3xl mx-auto">
+            <p class="accent-text font-serif font-bold tracking-[0.2em] text-xs uppercase mb-4">Топ-10 участников по активу за неделю</p>
+            <h1 class="text-5xl md:text-7xl font-serif font-black magazine-title mb-6">ВЕСТНИК<br>MON AMI</h1>
+            <div class="w-24 h-1 bg-magazine-accent mx-auto mb-6"></div>
+            <p class="text-stone-600 text-sm md:text-base italic font-serif">
+                Самые скандальные, токсичные и обсуждаемые личности этой недели. Главные сплетни чата собраны здесь.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-10 md:py-16">
+        
+        <section class="mb-16 bg-white p-6 md:p-8 rounded-xl shadow-[0_4px_20px_-10px_rgba(0,0,0,0.1)] border border-stone-100">
+            <h2 class="text-2xl font-serif font-bold text-center mb-6 border-b border-stone-100 pb-4">Оглавление: Выбери свою жертву</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="#member-1" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">1. Отец</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-2" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">2. Marina Verbakh</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-3" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">3. ∴Чеширский∴</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-4" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">4. Лаура</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-5" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">5. Ирина</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-6" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">6. Грешник</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-7" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">7. Eugène Onéguine</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-8" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">8. НЕМКА .</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-9" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">9. luxury</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+                <a href="#member-10" class="group flex items-center justify-between p-3 rounded-lg bg-stone-50 hover:bg-rose-50 transition-colors border border-transparent hover:border-rose-100">
+                    <span class="font-serif font-semibold text-stone-800 group-hover:text-magazine-accent transition-colors">10. 🪐 (Настя)</span>
+                    <span class="text-stone-400 group-hover:text-magazine-accent">↓</span>
+                </a>
+            </div>
+        </section>
+
+        <article id="member-1" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">01</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Отец, Армянское радио и шахматные баталии</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/VgXAXGM.jpg" alt="Отец" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Отец'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Наш сегодняшний выпуск посвящен человеку, который держит в страхе всех новичков, чинит питерские «Рендж Роверы» до винтика и считает себя главным Казановой всея Руси. Встречайте — Отец! Человек-загадка, человек-банхаммер и просто армянский джентльмен из Стрельны. Вот краткая сводка его грехов за последнее время:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💋 Служба фейс-контроля и фетиш на голосовухи</h3>
+                <p>Ни одна новая девушка не может просто так зайти в чат. У Отца работает жесткая таможня: Имя, возраст, город и ОБЯЗАТЕЛЬНОЕ голосовое сообщение,. Отказалась? Получишь порцию сарказма и угроз от бати. Записала милый войс? Держи щедрую «награду» от Ириса,. А если ты еще и скинешь фотку, то Отец моментально включает режим мартовского кота и обещает приехать на Василеостровский, чтобы «покушать»,.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💍 Охотник за замужними</h3>
+                <p>Отец сделал шокирующее признание, от которого местная полиция нравов впала в ступор. Оказывается, холостячки — это скучно. Наш герой предпочитает замужних дам, чьи мужья уехали в командировку (желательно куда-нибудь в Сербию),. Как говорит сам Отец: «Смотрю на них, любуюсь... а муж в Сербии раз в три месяца приезжает»,. Никаких тебе ЗАГСов и детей, только чистый профит и ожидание, пока муж закроет дверь с той стороны,.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">♟ Гроссмейстер диванных войск</h3>
+                <p>Когда Отцу скучно, он не идет читать книги, он идет унижать (или быть униженным) в шахматы на Lichess,. Его коронка — староиндийская защита, которую он применяет, когда играет «на серьезке». Шахматные турниры в чате — его личная Олимпиада, где он вызывает на бой всех подряд,.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔨 Банхаммер и свержение с престола</h3>
+                <p>Токсичность Отца может сравниться только с его любовью к кнопке «Бан». Он раскидывает баны быстрее, чем дышит. Пошутил про собаку? Бан навсегда. Нагрубил? Летишь в мут. Пришел с неясными намерениями? До свидания. Правда, карма — штука хитрая: в один прекрасный момент коллеги-модераторы не выдержали его диктатуры и разжаловали самого Отца. Но мы-то знаем, что теневое правительство всё равно за ним.</p>
+
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚗 Питерская романтика и музыкальный вкус</h3>
+                <p>В перерывах между соблазнением милф и раздачей банов, Отец трудится в автосервисе на Бухарестской, разбирая премиум-автомобили,. Он искренне гордится своими армянскими корнями, заявляя, что «всё, что есть на этой планете, придумали армяне». А его музыкальный вкус варьируется от жесткого бразильского фонка до Милен Фармер и хитов Боки,,.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Отец — это гремучая смесь кавказской самоуверенности, питерской меланхолии и чатовского тирана. Главное — не называйте его пиздюком, иначе он пройдется по всей вашей родословной.
+                </div>
+            </div>
+        </article>
+
+        <article id="member-2" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">02</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Мамасита из Рима, железо и алкогольный детокс</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/MvLpE0V.jpg" alt="Marina Verbakh" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Marina'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Сегодня на операционном столе нашего журнала оказалась сама Мать всея чата, местная богиня правосудия и женщина, чей банхаммер бьет быстрее, чем вы успеете сказать слово «борщ». Встречайте: Marina Verbakh! Казахский паспорт, итальянская прописка и характер, закаленный в боях с новичками. Давайте покопаемся в ее грязном (и не очень) белье:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🍷 Алкогольная диета и уколы красоты</h3>
+                <p>На днях наша донна с размахом отметила свое 39-летие. Праздник удался настолько, что Марина решила устроить внутри себя коктейль Молотова, смешав джин, вино и пиво. Утром Рим содрогнулся от похмелья королевы, которую от смерти спас только чудодейственный аспирин. Но за фигуру можно не переживать: милфа колет себе модный препарат для похудения, стоически терпя тошноту по вечерам. А вот борщ она не ест принципиально — говорит, это блюдо ассоциируется у нее с поминками. Видимо, хоронила там тех, кто не скинул голосовое при входе.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💪 Железная леди с порванными связками</h3>
+                <p>Если вы думали, что Марина — это хрупкая фиалка, то спешу вас расстроить. При росте 180 см она жмет от груди больше, чем весит половина мужиков в этом чате. В прошлом у нее жесткий большой теннис, который закончился двойным переломом щиколотки и чуть не обернулся убийством врача-коновала руками Марининой мамы. Теперь наша валькирия пересела на конный спорт. Дома расслабиться тоже не выходит: купленные попугаи оказались пернатыми демонами, которые орут благим матом с 7 утра.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💅 Гарем, флирт и фетиш на мужские кисти</h3>
+                <p>В чате Марина состоит в «лавандовом браке» с Monarch, но это лишь ширма для ее бесконечного флирта. Она открыто заявляет, что является рукофетишисткой и пускает слюни на красивые мужские кисти. Сегодня она называет Чеширского «лучшим из людей», завтра просит Олега скинуть свежие фотки, а посреди ночного обсуждения русского рэпа может просто выдать в чат: «Пошли сосаться». В общем, женщина берет от жизни всё.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔨 Диктатура и расстрельные списки</h3>
+                <p>Марина — это инквизиция чата. Новички, не записавшие голосовое сообщение, отправляются на выход с такой скоростью, что не успевают даже понять, куда попали. А если кто-то решит покачать права в голосовом чате (Леська, покойся с миром) — моментально ловит преды за токсичность и отправляется в перманентный бан. Как заявляет сама Марина: «Я ваш Бог и Монолит». И спорить с женщиной, которая играет в Сталкер и Mass Effect, мы вам категорически не советуем.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Марина — это идеальный баланс между европейским шиком, суровой качалкой и чатовским тираном. Будьте с ней ласковы, скидывайте фотки рук и никогда не предлагайте ей суп со свеклой.
+                </div>
+            </div>
+        </article>
+
+        <article id="member-3" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">03</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Английский пациент, асексуальный гастритник и пират из Оксфордшира</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/7TF6lpY.jpg" alt="Чеширский" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Чеширский'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Наша редакция добралась до верхушки чатовской пищевой цепи. Сегодня под лупой — ∴Чеширский∴ (он же Владыка, он же Бедный студент). Старший админ, диктатор, философ-укурыш и человек, который живет в Англии так долго, что скоро начнет мяукать с британским акцентом. Итак, вскрываем архивы:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🍆 Асексуальный девственник-фантазер</h3>
+                <p>Наш котик открыто заявляет, что держит целибат с самого рождения и является «гетеросексуальным асексуалом». По его авторитетному мнению, трогать свой прибор — это гейство, поэтому ручки всегда держит на столе. Зато в реальности он готовится съехаться со своей бывшей любовью, с которой прожил много лет, и ее болгарской подругой в один большой дом. Как говорит сам Чешир, зачем отказываться, если девушки сами позвали платить за аренду, а ему для счастья достаточно матраса на полу и телевизора.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🥦 Магический садовод и ингаляции</h3>
+                <p>Здоровый образ жизни? Нет, не слышали. Чеширский — амбассадор «волшебных семечек» и водных процедур через ведро в гараже. В новом доме он собирается обустроить теплицу, засадить ее огурцами, помидорами и обязательно «случайно» уронить туда семена из тайной заначки. А когда чат начинает его бесить, он просто забивает свой «ингалятор» и ловит абсолютный дзен.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚑 Алкогольный детокс и срыв</h3>
+                <p>Недавно желудок сыграл с Чеширом злую шутку, отправив его на больничную койку петь реквием по мечте. Наш герой гордо заявил о нескольких неделях абсолютной трезвости впервые за долгие годы. Хвастался, что стал высыпаться и меньше ненавидеть этот мир по утрам. Но британская выдержка дала сбой: сосед сдал экзамен, притащил шампанское, и кодировка была успешно пробита, полита вишневым сидром и отшлифована крабовым салатиком.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💻 «Бедный студент» с замашками мажора</h3>
+                <p>Чеширский постоянно прибедняется, даже сменил ник на «Бедный студент». Говорит, что заваривает пакетик чая по несколько раз ради экономии. А потом этот же «нищий» заместитель директора магазина одежды идет и спускает тысячи фунтов на новый навороченный игровой ноутбук ASUS. И всё это ради чего? Чтобы качать с торрентов бесплатные пиратские игрушки и с кайфом гонять в старье.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔨 Кровавый диктатор и банхаммер</h3>
+                <p>Чеширский не скрывает, что он — жертва собственного диктаторского режима. Он не сглаживает углы, он рубит с плеча, заявляя нарушителям: «не нравится — терпи, красавица». Именно он эффектно отправил в вечный бан местную душнилу, прихлопнул вечно недовольного душного русофоба и с легкой лапы раздает путевки на выход любым залетным неадекватам и интернет-троллям.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Чеширский — это гремучий коктейль из оксфордского снобизма, пиратской романтики, растаманского дзена и токсичного правосудия. Осторожно: может выдать бан просто за то, что вы дышите в его сторону без должного уважения.
+                </div>
+            </div>
+        </article>
+
+        <article id="member-4" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">04</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Армянская владычица, фетиш на гс и бухгалтерия разврата</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/38fKBHZ.jpg" alt="Лаура" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Лаура'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Редакция наконец-то добралась до самой верхушки местной пищевой цепи. Падайте ниц, сегодня на нашем прозекторском столе — 🖤🐾 Лаура! Владелица чата, самопровозглашенная «Гузеева» этой тусовки, страстная армянка и женщина, чей банхаммер всегда заряжен. Вскрываем архивы нашей королевы:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🎙 Жесткая таможня и голосовой фетиш</h3>
+                <p>Если ты новичок и зашел в этот чат — готовь связки. У Лауры есть железобетонное правило и, как она сама признается, личный «фетиш» — заставлять всех записывать голосовые сообщения с именем, возрастом и городом. Думал отмолчаться или отшутиться? До свидания, отказ не принимается, летишь в бан. Эта женщина любит ушами, и точка.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🫦 Гарем, милфа-флирт и обещание нюдсов</h3>
+                <p>Лаура открыто наслаждается своим статусом 30+ (хотя выглядит так молодо, что ее возраст постоянно путают). Она не скрывает, что «учится флиртовать как милфа», и даже грозилась скинуть в чат туториал, как правильно и красиво снимать нюдсы после тридцати. Вокруг нее вьются стаи очарованных самцов: Ярослав заявляет, что она — главная причина, по которой он каждое утро заходит в чат, Димас открыто мечтает ее «отжарить», а где-то в запасе томится малолетний поклонник на 12 лет младше. Когда Лауре становится скучно, она просто кричит в чат: «Девочки, свободная касса!».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔞 Профессор сексологии</h3>
+                <p>Как истинная владелица, Лаура любит задавать пикантный тон беседам. Именно она устраивает «дни эротики и секса», закрепляя в чате посты про рекорды Гиннесса с сотней оргазмов в час и обсуждения психологии возбуждения. Мужики пускают слюни, но Лаура держит дистанцию.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💻 Страдания визажиста-бухгалтера</h3>
+                <p>В реальной жизни наша роковая дива страдает от бытия бухгалтером (иногда визажистом). Она стабильно ноет из-за недосыпа, проклинает будильники в 6:30 утра и мечтает дожить до выходных. Бытовуху Лаура презирает всей армянской душой: заявляет, что лучше будет сидеть в офисе, чем убираться дома. За свою жизнь она ни разу не полола грядки, а из всех вещей стирает исключительно «свои трусики и носки».</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Лаура — это гремучий коктейль из кавказского темперамента, офисной усталости и абсолютной диктатуры. Девушка, которая держит мужиков за горло и заставляет записывать кружочки. Главное правило: восхищайся, скидывай голосовые и не беси злую тетю!
+                </div>
+            </div>
+        </article>
+
+        <article id="member-5" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">05</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Астраханская императрица, винный сомелье и фетиш на левую ногу</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/Ji9bxkK.jpg" alt="Ирина" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Ирина'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Редакция нашего токсичного глянца продолжает препарировать администрацию. Сегодня под наши сапфировые скальпели легла Ирина — младший админ, астраханская царица, главная по винишку и женщина, которая решит все ваши проблемы одним метким пинком. Открываем ее досье:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🍷 Винная диета и сырная религия</h3>
+                <p>Если в чате звучит слово «вино», значит, Ирина уже открывает бутылку. Среда, пятница или необходимость вставать на работу в 5:30 утра — для хорошего бокала не нужен повод. К вину обязательно полагается сыр, потому что, как заявляет сама наша героиня: «Сыр не может быть не вкусным». А если день не задался, у нее есть фирменный рецепт: налить бокал и пойти «рыдать в кота».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🍜 Корейские пытки и спортзал</h3>
+                <p>Ирина — женщина контрастов. С одной стороны, она пашет на двух тренировках, чтобы попа не стала «рыхлой и дряблой». С другой — когда ей грустно или просто скучно, она заваривает ядерную корейскую лапшу «Бульдак», от которой из ушей идет дым, и запивает этот кулинарный шедевр кефиром. Ну а что вы хотели от дамы, которая в детстве ела черную икру ложками прямо из тазика? Астраханские корни дают о себе знать.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🦵 Охотница за левой ногой и бывший муж</h3>
+                <p>В личной жизни Ирины всё сложно, но очень весело. Ее бывший муж отличился тем, что после развода отобрал у нее обручальное кольцо. Теперь она в активном поиске и угрожает жениться на каждом симпатичном парне чата, который умеет готовить или просто красиво стоит. Но ее главный фетиш — это мужские ноги. Она открыто терроризировала Eugène Onéguine, требуя, чтобы он скинул ей фотографию именно своей левой ноги. Пока он ломался, Ирина успела оценить и другие мужские достоинства, не забывая просить продолжения банкета.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔨 Таможенный контроль и виртуальные пинки</h3>
+                <p>Как модератор, Ирина не знает пощады. Зашел в чат? Быстро пиши возраст, город и кидай голосовое сообщение, иначе полетишь в бан быстрее, чем успеешь сказать «мяу». Раздражаешь ее? Получишь в лицо командой бота Ириса «пнуть». Она сама с гордостью соглашается со званием «токсичной суки» и периодически выписывает преды всем, кто начинает ее бесить или умничать.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Ирина — это жгучая смесь астраханского темперамента, винного амбре, корейской лапши и административного абьюза. Главное — вовремя подливать ей вино, не называть ее старой и по первому требованию скидывать левую ногу.
+                </div>
+            </div>
+        </article>
+
+        <article id="member-6" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">06</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Сочинский Казанова, охотник на милф и ворованные провода</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/VyA0dUm.jpg" alt="Грешник" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Грешник'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Наша редакция смахнула пыль с архивов и надела защитный костюм химзащиты, потому что сегодня на повестке дня — Грешник. Главный поставщик кринжа, любитель женщин постарше, ценитель крепкой чачи и человек, чья биография тянет на сериал для НТВ. Вскрываем досье этого кадра:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🔞 Кунислав и горькое молоко</h3>
+                <p>Грешник открыто позиционирует себя как главного альфа-самца всея Сочи, хотя по факту сам признается, что он «полупокер» и скуф. Его главная страсть — милфы. Недавно он сходил на свидание с 38-летней дамой из Адлера и принес в чат шокирующий гастрономический инсайт: оказывается, женское грудное молоко горчит. В перерывах между свиданиями он готов торговать своим огромным архивом домашнего порно в обмен на подписку Telegram Premium. А если вам нужен профессионал, обращайтесь: он гордо носит титул «Кунимэн» и «Кунислав».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🏃‍♂️ Анатомический феномен и кража цветмета</h3>
+                <p>Физиология Грешника нарушает все законы физики: при росте почти в два метра он весит как пушинка, хотя каждый день закидывает в себя калории тазами. Свой день он начинает в 5 утра, бегает кроссы, а по вечерам... чистит провода, которые «плохо лежали». Мечтает накопить на мотоцикл с одной лишь светлой целью — намотаться на столб, потому что «заебало всё».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚓 Криминальное чтиво и бега</h3>
+                <p>Грешник не скрывает своего темного прошлого. Парень успел побывать в браке, отсидеть на зоне, застать суровые разборки с наркотиками и даже побывать в бегах. Сейчас он тоже ходит по острию: на днях его прямо на закладке приняли опера, но он успел сбросить вес. Местная полиция нравов в лице luxury пыталась заткнуть ему рот, чтобы он не наговорил себе на новую статью, но Грешнику море по колено.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🐔 Куриные бои и виртуальный ЗАГС</h3>
+                <p>Его общение с Ириной — это отдельный вид искусства. Он называет её «глупой щелью», «курицей» и обещает положить ей на клюв свою гордость, чтобы она не шевелилась. За этот грязный язык он регулярно получает преды и пинки от модераторов. Но от ненависти до любви один клик: в итоге он принял предложение руки и сердца от местного бота и вступил в виртуальный брак, радуясь, что это «вторая девушка, сделавшая ему предложение».</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Грешник — это сочинский маргинал с душой романтика, который пьет 70-градусную чачу, слушает рок и готов продать душу (и свои интимные видео) за кусок хорошего гашиша. Берегите от него своих мам и плохо лежащие провода!
+                </div>
+            </div>
+        </article>
+
+        <article id="member-7" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">07</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Ульяновский аскет, гроза запятых и линуксоид-душнила</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/jUlBSPA.jpg" alt="Онегин" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Онегин'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Редакция снова в деле, и сегодня на наш алтарь сарказма ложится главный интеллигент чата, мамкин программист и человек, чья душнота может вызвать кислородное голодание. Встречайте — Eugène Onéguine (он же Женек, он же Франциск Ассизский, он же Хайле Селласие). Узник Ульяновской губернии, которая, по его собственным словам, является «дырой между Казанью и Самарой». Вскрываем кэш этого персонажа:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🤓 Граммар-наци и секта святой запятой</h3>
+                <p>Если вы написали сообщение без обособления обращения, Женя придет за вами. Он готов довести Марину до нервного срыва, заставляя ее ставить знаки препинания перед словом «учитель». Он искренне страдает, когда видит элементарные ошибки, и заявляет, что в такие моменты на душе скребет кошка-демон. При этом сам честно признается, что иностранные языки ему не даются от слова совсем. А классическую литературу вроде Достоевского он и вовсе на дух не переносит, заявляя, что это редкостная нудятина.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💻 Линукс головного мозга и трудоголизм</h3>
+                <p>Наш герой — начинающий айтишник-самоучка. Он сменил уже несколько дистрибутивов и гордо сидит на Arch Linux, потому что его старенький ноут на Windows уже почти отправился к праотцам. Отношение к "винде" у него максимально радикальное: он готов выкинуть её с балкона и заявляет, что никогда не вернется на эту систему, даже если ему приставят двустволку к заднице. Ради покупки нового дорогущего макбука он устроился на вторую работу и теперь пашет с раннего утра до позднего вечера.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💀 Анатомия, голодомор и медкомиссия</h3>
+                <p>В последнее время Женя стремительно тает на глазах: при высоком росте он весит как пушинка, скинув приличную массу за полгода, хотя утверждает, что жрет как невменяемый и обожает заедать стресс тортиками. На днях он устроил в чате настоящую драму, проходя медкомиссию для работы: жаловался на то, что не ел с самого утра, готов был сожрать все на своем пути и ныл на бесконечные очереди. Зато хвастается, что легко отожмется и подтянется много раз без проблем.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🥀 Жадный романтик и кошачий батя</h3>
+                <p>В делах амурных Онегин весьма прагматичен. Он открыто заявляет, что никогда не станет дарить девушкам дорогие цветы, потому что это просто «трава, которая завянет через пару дней». Уж лучше гаджеты или часы! В свободное время Женек рисует карандашом (и весьма недурно), бренчит на гитаре, играет на пианино и крутит карты в руках для моторики. А дома его ждут две кошки: престарелая британка Аська и шотландка Мона, которую он ласково называет "демоном".</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    Eugène Onéguine — это ядерная смесь айтишного снобизма, ульяновской безнадеги и претензии на аристократизм. Он исправит все ваши ошибки в тексте, нарисует ваш портрет, а потом задушнит лекцией про превосходство Линукса. Главное — не просите у него цветы!
+                </div>
+            </div>
+        </article>
+
+        <article id="member-8" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">08</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Боевой из голубого вагона, грузинское вино и федеральные связи</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/Z5ldeZm.jpg" alt="Немка" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Немка'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Сегодня на первой полосе нашего токсичного вестника человек-хамелеон, обладатель огромного списка диагнозов и сомнительных наград. Встречайте — БОЛЬШЕ НЕ ГРУСТНАЯ НЕМКА . (в миру Крик Натурала, Влади и просто «боевой любитель мужчин»). Открываем досье на нашу главную «Сучку года»:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💅 Карьера под столом и стена славы</h3>
+                <p>Наш герой открыто заявляет, что его основное рабочее место находится под столом, где он активно применяет свой рабочий рот. Недавно он шокировал чат неожиданным достижением: впервые трудился ЗА столом, а не ПОД ним! В его бездонной копилке регалий от Ириса гордо красуются звания «Девственник», «Чернильница с опытом», «Она потела Диором» и «Она была три в одном». Сам он без стеснения именует себя ведьмой, шлюхой и подстилкой майора.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🍷 Грузинское вино, чужие дети и потерянная машина</h3>
+                <p>Недавно Немка решил расслабиться в преддверии чьей-то свадьбы. В ход пошло грузинское вино, которое, по его экспертному мнению, пьется легко, как компот, но бьет по шарам словно крепкая водка. Итог вечеринки: пьяный угар, поход за продуктов с детьми друга (которые своими криками довели немецких бюргеров до истерики) и эпичный финал — потерянная неизвестно где машина.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🩺 Медицинские фетиши и большие пальцы</h3>
+                <p>Даже поход к стоматологу этот персонаж умудряется превратить в эротическую фантазию. Отправившись на хирургическую чистку десен, он радостно доложил чату, что обслуживать его рот будут грек и армянин. Главное преимущество этих врачей, по его словам, — их очень большие пальцы.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚓 Криминалист из голубого вагона</h3>
+                <p>Немка успешно сдал экзамен по криминалистике и теперь мнит себя решалой. В перерывах между жалобами на жизнь он пугает Отца связями в федеральной полиции, гордо величает себя «федеральной москвичкой» и общается в стиле «уцыыы, не мороси да». При этом он честно признается, что едет в голубом вагоне и является боевым представителем нетрадиционной ориентации.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💍 Гарем и виртуальное насилие</h3>
+                <p>В личной жизни у героя творится полная вакханалия. Он сыграл скоропалительную свадьбу с Владыкой, параллельно признаваясь в безграничной преданности Dadddddddddy, но по факту — просто использует команды бота, чтобы виртуально насиловать всех подряд, включая Станислава и Чеширского. А когда ему хочется внимания, он просит мужиков скинуть пикантные фотографии, оправдывая свое поведение внезапно наступившей овуляцией.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    БОЛЬШЕ НЕ ГРУСТНАЯ НЕМКА . — это ураган из провокаций, винных паров и отборного кринжа. Держите свои двадцать первые пальцы при себе, иначе он заберет их в свою необъятную коллекцию!
+                </div>
+            </div>
+        </article>
+
+        <article id="member-9" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">09</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Столичная штучка, убийца недомачо и чатовский надзиратель</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/7r0KZmM.jpg" alt="luxury" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=luxury'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Редакция нашего токсичного вестника смахнула пыль с архивов, чтобы препарировать свежую кровь. Сегодня на наших страницах — 𝐥𝐮𝐱𝐮𝐫𝐲 (она же Каролина из Москвы). Девушка, которая ворвалась в чат и моментально заставила местных альфа-самцов вилять хвостиками, забыть про сон и предлагать путевки на курорты. Вскрываем ее досье:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">📄 Королева бюрократии и спортивных травм</h3>
+                <p>В реальной жизни наша дива перебирает бумажки в отделе, жалуясь, что текста там много, а смысла, как всегда, ноль. Зато после работы она отправляется на добровольные пытки — в спортзал и бассейн. Правда, после тренировок она стабильно стонет на весь чат, что у нее все болит, будто ее жестоко избили в подворотне. А вот чтение книг в ее расписание не входит: Каролина открыто заявляет, что читать она не любит, ведь на работе и так скучно. Правильно, зачем читать, если можно просто украшать собой этот мир?</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚓 Личный прокурор Грешника</h3>
+                <p>Когда местный маргинал Грешник начал хвастаться на весь чат своими криминальными подвигами с закладками и побегами от оперов, Каролина моментально включила режим сурового следователя. Она жестко осадила мамкиного гангстера, заявив, что его слишком длинный язык и короткий поводок быстро превратятся в петлю на шее, и пообещала, что за такие сказки его быстро оформят в будку. Кажется, после ее отчиток Грешник даже немного протрезвел.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">👑 Укротительница гарема и «самый красивый жопкин»</h3>
+                <p>Стоило Каролине появиться, как вокруг нее тут же образовался фан-клуб. Местный богач infantry (он же Даня) поплыл быстрее всех: начал называть ее «самым красивым жопкиным в мире», слать комплименты и заманивать в совместные путешествия за границу. Но наша столичная штучка держит марку и мастерски динамит ухажеров, отправляя их фантазии в утиль и называя залетных парней «очередными недомачо».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🚗 Питерские туры и дразнилки от Отца</h3>
+                <p>Не остался в стороне и Отец, который тут же начал подкатывать с предложениями организовать ей персональный тур по Питеру в компании «отбитых парней». Каролина с удовольствием принимает правила игры, кидает манящие фоточки и открыто дразнит Отца, заставляя его пускать слюни на экран.</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    𝐥𝐮𝐱𝐮𝐫𝐲 — это классическая столичная сердцеедка. В меру капризная, в меру строгая, мастерски френдзонит чатовских богачей и ставит на место криминальных элементов. Смотреть можно, восхищаться нужно, но трогать — опасно для самооценки!
+                </div>
+            </div>
+        </article>
+
+        <article id="member-10" class="mb-20 pt-8 border-t-2 border-stone-200">
+            <div class="mb-6">
+                <span class="text-magazine-accent font-serif font-black text-6xl block mb-2 opacity-20">10</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold uppercase leading-tight">Алко-сутки в Майкопе, сбежавшая невеста и извинения на камеру</h2>
+            </div>
+            
+            <img src="https://i.imgur.com/RU2GyZm.jpg" alt="Настя" class="w-full h-auto rounded-xl shadow-lg mb-8 object-cover max-h-[600px] bg-stone-100" onerror="this.src='https://placehold.co/600x800/e7e5e4/be123c?text=Настя'">
+            
+            <div class="space-y-5 text-stone-700 text-lg">
+                <p class="drop-cap">Редакция подготовила для вас досье на главную королеву ночных смен и амбассадора выгорания в нашем чате. Встречайте — 🪐 (она же Настя)! 24-летняя дива прямиком из Майкопа, Адыгея, чья жизнь напоминает трагикомедию с элементами артхауса. Вскрываем архивы нашей уставшей звезды:</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🥂 Алко-смены, шоты и преждевременная старость</h3>
+                <p>Настя — это человек, который живет на работе сутками, с 9 утра до 9 утра. Как выживать в таком графике? Легко! Нужно просто пить сеты шотов, а потом записывать пьяные кружочки в чат с мольбами о спасении от похмелья. В свои юные годы Настя уже бьет тревогу: в видеосообщениях она трагично заявляет, что у нее морщины под глазами, она стареет, и вообще ночные смены доведут ее до суицида. Как говорит сама Настя, раньше ПТСР не было, просто за баней вешались.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💔 Побег от чеченца и поиск мужа в Дагестане</h3>
+                <p>Личная жизнь нашей героини — это просто песня. Парней нет, вокруг «один кринж». Зато в анамнезе побег из-под венца: один чеченец уже звал ее замуж, но она мастерски «слилась». Теперь в ее планах окончательно поехать кукухой, рвануть в Дагестан искать мужа и брутально скакать на лошадях по горам и полям (ипподромы — это для слабаков!). А если вы вдруг решите предложить ей завести детей, то у нее наготове железный щит — гордое заявление о бесплодии. К слову, единственные нормальные отношения в ее жизни были с парнем-Весами.</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">💅 Нормисный маникюр, мечты о сиськах и флирт</h3>
+                <p>На работе Настю заставили сделать скучный «нормисный» маникюр, из-за чего она устроила настоящую трагедию в чате, тоскуя по своим длиннющим стилетам, об которые когда-то ломала мизинцы. Но главная мечта всей ее жизни куда масштабнее: она открыто заявляет, что сделает себе грудь и вот тогда-то наконец будет по-настоящему счастлива. В ожидании этого чуда она активно флиртует, называя грозного Отца «малюточкой» и «маленьким».</p>
+                
+                <h3 class="font-serif font-bold text-xl text-stone-900 mt-8 mb-2">🤬 Опасный язык и искусство извинений</h3>
+                <p>С кавказским темпераментом Настя знакома не понаслышке: из армянского она знает только маты. На днях она решила поиграть с огнем и неосторожно назвала всех кавказцев чата обидным словом. Запахло баном и кровью, но наша дива моментально переобулась в воздухе. Она записала трогательное голосовое с извинениями, выдав чату свой главный жизненный лайфхак: «В таких моментах главное вовремя извиниться, понимаешь?». И ведь сработало!</p>
+
+                <div class="mt-8 p-6 bg-stone-100 border-l-4 border-magazine-accent rounded-r-lg italic text-stone-800">
+                    <strong class="font-serif text-lg block mb-1">Вердикт редакции:</strong> 
+                    🪐 Настя — это гремучая смесь из рабочих срывов, текилы, тоски по силикону и умения выходить сухой из воды. Девушка-ураган, которая сначала оскорбит, а потом очарует. Главное — не заставляйте ее делать скучный маникюр!
+                </div>
+            </div>
+        </article>
+
+        <section class="mt-24 p-8 md:p-12 bg-white rounded-2xl shadow-[0_10px_40px_-15px_rgba(0,0,0,0.1)] border border-stone-200 text-center">
+            <h3 class="text-4xl font-serif font-black text-stone-900 mb-3">Голосование Редакции</h3>
+            <p class="text-stone-500 mb-10 font-serif italic">Кого мы официально назначаем главным генератором интриг этой недели?</p>
+            
+            <div id="poll-container" class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <!-- Кнопки голосования -->
+                <button onclick="vote('Отец')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Отец</button>
+                <button onclick="vote('Marina')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Marina</button>
+                <button onclick="vote('Чеширский')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Чеширский</button>
+                <button onclick="vote('Лаура')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Лаура</button>
+                <button onclick="vote('Ирина')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Ирина</button>
+                <button onclick="vote('Грешник')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Грешник</button>
+                <button onclick="vote('Eugène')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Eugène</button>
+                <button onclick="vote('НЕМКА')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">НЕМКА</button>
+                <button onclick="vote('luxury')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">luxury</button>
+                <button onclick="vote('Настя')" class="p-4 rounded-xl border border-stone-200 hover:border-magazine-accent hover:text-magazine-accent transition-all font-bold text-sm bg-stone-50 shadow-sm">Настя</button>
+            </div>
+
+            <!-- Результаты (скрыты по умолчанию) -->
+            <div id="poll-result" class="hidden mt-8 p-8 bg-stone-50 rounded-xl border border-stone-200 text-left">
+                <h4 class="text-2xl font-serif font-bold text-stone-900 mb-4 text-center">Результаты тайного голосования</h4>
+                <p id="poll-message" class="text-magazine-accent font-serif font-bold mb-8 text-xl text-center italic"></p>
+                <div class="space-y-4" id="bars-container">
+                    <!-- Полоски графиков добавятся через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-10 text-stone-500 text-sm mt-12 bg-white border-t border-stone-200">
+        <p class="font-serif">&copy; 2026 ВЕСТНИК MON AMI. Все совпадения не случайны, все баны заслужены.</p>
+    </footer>
+
+    <script>
+        function vote(name) {
+            document.getElementById('poll-container').style.display = 'none';
+            const resultDiv = document.getElementById('poll-result');
+            const message = document.getElementById('poll-message');
+            const bars = document.getElementById('bars-container');
+            
+            resultDiv.classList.remove('hidden');
+            
+            // Кастомные сообщения для каждого
+            const messages = {
+                'Отец': "Отец побеждает! Завтра ждем тур по Питеру.",
+                'Marina': "Мать всея чата одобрила этот выбор. Кидаем фото кистей в знак уважения.",
+                'Чеширский': "Британская корона ликует. Огурцы заколосились.",
+                'Лаура': "Выбор Владычицы! А теперь быстро записали кружок с благодарностями.",
+                'Ирина': "Астрахань празднует! Наливаем вино.",
+                'Грешник': "Грешник обещал отметить это дело. Прячьте цветмет!",
+                'Eugène': "Победа! Торжественная установка Arch Linux объявляется открытой.",
+                'НЕМКА': "Федеральная полиция в восторге. Вагон тронулся.",
+                'luxury': "Столичная дива принимает ваши голоса, недомачо.",
+                'Настя': "Победа! В честь этого Настя записала кружок с извинениями."
+            };
+
+            message.innerText = messages[name] || `Ваш выбор: ${name}!`;
+
+            const candidates = ['Отец', 'Marina', 'Чеширский', 'Лаура', 'Ирина', 'Грешник', 'Eugène', 'НЕМКА', 'luxury', 'Настя'];
+            
+            let totalLeft = 100;
+            let results = [];
+            
+            // Победителю даем от 30 до 45 процентов
+            candidates.forEach(c => {
+                if(c === name) {
+                    let p = Math.floor(Math.random() * 15) + 30; 
+                    results.push({name: c, percent: p});
+                    totalLeft -= p;
+                } else {
+                    results.push({name: c, percent: 0});
+                }
+            });
+
+            // Распределяем остаток
+            for(let i=0; i<9; i++) {
+                let p = Math.floor(Math.random() * (totalLeft / 1.5));
+                let idx = results.findIndex(r => r.percent === 0);
+                if(idx > -1) {
+                    results[idx].percent = p;
+                    totalLeft -= p;
+                }
+            }
+            let idx = results.findIndex(r => r.percent === 0);
+            if(idx > -1) results[idx].percent = totalLeft;
+
+            // Сортируем
+            results.sort((a,b) => b.percent - a.percent);
+
+            // Отрисовка полос
+            results.slice(0, 5).forEach(r => {
+                const isWinner = r.name === name;
+                bars.innerHTML += `
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-sm md:text-base">
+                        <div class="w-32 font-bold ${isWinner ? 'text-magazine-accent' : 'text-stone-600'}">${r.name}</div>
+                        <div class="flex-1 bg-stone-200 rounded-full h-3 overflow-hidden">
+                            <div class="${isWinner ? 'bg-magazine-accent' : 'bg-stone-400'} h-full rounded-full transition-all duration-1000 w-0" data-width="${r.percent}%"></div>
+                        </div>
+                        <div class="w-12 text-right font-serif text-stone-500">${r.percent}%</div>
+                    </div>
+                `;
+            });
+
+            // Анимация 
+            setTimeout(() => {
+                document.querySelectorAll('#bars-container [data-width]').forEach(el => {
+                    el.style.width = el.getAttribute('data-width');
+                });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
